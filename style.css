@@ -1,0 +1,173 @@
+/* header{
+    background-color: white;
+    box-shadow: ;
+} */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.nav-item {
+  background-color: white;
+  box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  height: 60px;
+  display: flex;
+  gap: 50px;
+  justify-content: center;
+  align-items: center;
+}
+.nav-item li {
+  list-style: none;
+}
+.nav-item li a {
+  text-decoration: none;
+  color: blue;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 600;
+}
+.nav-item li a:hover {
+  border-bottom: 2px solid blue;
+  padding-bottom: 5px;
+}
+
+/* body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+} */
+
+.main-cards-12 {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+}
+.main-profile-container {
+  height: 270px;
+  width: 270px;
+  background-color: white;
+  box-shadow:
+    0px 10px 15px -3px rgba(0, 0, 0, 0.1),
+    0px 10px 15px -3px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+}
+.child-profile-image {
+  width: 100%;
+  background-color: rgb(2, 2, 183);
+  height: 35%;
+  border-top-right-radius: 15px;
+  border-top-left-radius: 15px;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  position: relative;
+}
+.child-profile-image img {
+  height: 100px;
+  max-width: 100px;
+  border-radius: 50%;
+  border: 2px solid blue;
+  padding: 0;
+  position: absolute;
+  top: 15px;
+  background-color: aliceblue;
+}
+.child-profile-content {
+  width: 100%;
+  /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+/* .profile-name-data h2{
+ margin-top: 15px 0 0 0;
+ padding: 0;
+}
+.profile-name-data h3{
+     margin-top: 0 0 0 0;
+ padding: 0;
+} */
+
+.profile-name-data {
+  display: flex;
+  flex-direction: column;
+  margin-top: 30px;
+  text-align: center;
+}
+.profile-name-date-span {
+  font-size: 25px;
+  font-family: "Google Sans", sans-serif;
+  font-weight: 600;
+}
+.profile-job-date {
+  font-size: 15px;
+  font-family: "Google Sans", sans-serif;
+  font-weight: 500;
+}
+/* .profile-icon-data {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.profile-icon-data a {
+  text-decoration: none;
+  font-size: 10px;
+  padding: 5px;
+}
+.profile-icon-data a i {
+  background-color: blue;
+  padding: 8px;
+  color: aliceblue;
+  border-radius: 50%;
+}
+
+.profile-icon-data a i:hover {
+  background-color: transparent;
+  color: blue;
+  transform: scale(1.5);
+  transition: all 1s;
+} */
+ .profile-icon-data{
+   width: 100%;
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 10px;
+  gap: 10px; 
+ }
+ .profile-icon-data a{
+    background-color: blue;
+    color: white;
+   text-align: center;
+   border-radius: 5px;
+    padding: 5px;
+    font-size: 15px;
+ }
+  .profile-icon-data a:hover{
+    transform: scale(1.5);
+    transition: all 1s;
+    background-color: transparent;
+    color: blue;
+  }
+.profile-button {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.profile-button a {
+  text-decoration: none;
+  color: white;
+  font-family: poppins;
+  font-size: 15px;
+}
+.profile-button button {
+  background-color: blue;
+  padding: 8px 20px 8px 20px;
+  border: none;
+  margin-left: 10px;
+  border-radius: 15px;
+}
